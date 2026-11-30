@@ -1,2 +1,2 @@
-variable "region" { default = "us-east-1" }
+variable "region" { default = "eu-north-1" }
 variable "name" { default = "nahde" }
