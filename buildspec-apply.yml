@@ -1,0 +1,10 @@
+version: 0.2
+phases:
+  install:
+    commands:
+      - curl -fsSLo tf.zip https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_amd64.zip
+      - unzip -o tf.zip terraform -d /usr/local/bin
+  build:
+    commands:
+      - terraform init -input=false
+      - terraform apply -input=false tfplan
